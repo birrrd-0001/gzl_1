@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#07111f">
-  <meta name="description" content="泡药机 K230 图像采集 Python 程序和 project.bin 数据文件下载。">
+  <meta name="description" content="在线查看 K230 泡药机采集程序，并下载 Python 代码与泡药机原始数据文件。">
   <title>泡药机数据文件 | 智测精构</title>
   <style>
     :root{color-scheme:dark;--bg:#07111f;--panel:#10243b;--line:rgba(126,211,255,.2);--text:#edf7ff;--muted:#a3b6c6;--cyan:#55d9ff;--green:#55efbd}
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:48px 20px;color:var(--text);font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 75% 0,rgba(40,113,166,.2),transparent 44%),var(--bg)}
-    a{color:inherit}main{width:min(920px,100%);margin:5vh auto}.eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}.panel{margin-top:24px;padding:clamp(24px,5vw,42px);border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(16,36,59,.94),rgba(7,17,31,.96));box-shadow:0 24px 70px rgba(0,0,0,.3)}
-    h1{margin:8px 0 12px;font-size:clamp(2rem,6vw,3.2rem)}h2{font-size:1.15rem}p{color:var(--muted);line-height:1.8}.files{display:grid;gap:14px;margin:28px 0}.file{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px;border:1px solid var(--line);border-radius:14px;background:rgba(7,17,31,.48)}.file h2,.file p{margin:0}.file p{margin-top:6px}.button{display:inline-flex;flex-shrink:0;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid rgba(85,217,255,.4);border-radius:10px;background:rgba(85,217,255,.1);color:var(--text);font-weight:700}.button:hover{background:rgba(85,217,255,.2)}
-    details{margin-top:26px;border:1px solid var(--line);border-radius:14px;background:rgba(4,12,23,.55)}summary{padding:16px 18px;cursor:pointer;color:var(--cyan);font-weight:700}pre{max-height:560px;overflow:auto;margin:0;padding:20px;border-top:1px solid var(--line);color:#d6e8f5;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}code{color:var(--green)}.note{padding:14px 16px;border-left:3px solid var(--cyan);background:rgba(85,217,255,.06)}.back{display:inline-block;margin-top:24px;color:var(--cyan)}@media(max-width:600px){body{padding:20px 14px}.file{align-items:flex-start;flex-direction:column}.button{width:100%}}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:48px 20px;color:var(--text);font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 75% 0,rgba(79,124,255,.18),transparent 42%),var(--bg)}
+    a{color:inherit}main{width:min(920px,100%);margin:5vh auto}.eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}.panel{margin-top:24px;padding:clamp(24px,5vw,42px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(16,36,59,.94),rgba(7,17,31,.94));box-shadow:0 24px 70px rgba(0,0,0,.24)}
+    h1{margin:8px 0 12px;font-size:clamp(2rem,6vw,3.2rem)}h2{font-size:1.05rem}p{color:var(--muted);line-height:1.8}.files{display:grid;gap:14px;margin:28px 0}.file{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px;border:1px solid var(--line);border-radius:14px;background:rgba(7,17,31,.55)}.file h2{margin:0 0 6px}.file p{margin:0;font-size:.9rem}.button{display:inline-flex;flex:none;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid rgba(85,217,255,.35);border-radius:10px;background:linear-gradient(120deg,rgba(85,217,255,.18),rgba(85,239,189,.12));color:var(--text);font-weight:700}.button:hover{background:rgba(85,217,255,.25)}
+    details{margin-top:26px;border:1px solid var(--line);border-radius:14px;background:rgba(4,12,23,.55)}summary{padding:16px 18px;cursor:pointer;color:var(--cyan);font-weight:700}pre{max-height:560px;overflow:auto;margin:0;padding:20px;border-top:1px solid var(--line);color:#d6e8f5;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}code{color:var(--green)}.note{padding:16px;border-left:3px solid var(--cyan);background:rgba(85,217,255,.06);font-size:.92rem}.back{display:inline-block;margin-top:22px;color:var(--cyan)}@media(max-width:560px){body{padding:24px 14px}.file{align-items:flex-start;flex-direction:column}.button{width:100%;text-align:center}}
   </style>
 </head>
 <body>
@@ -19,14 +19,14 @@
     <p class="eyebrow">智测精构 · K230 Capture Workflow</p>
     <section class="panel" aria-labelledby="page-title">
       <h1 id="page-title">泡药机数据文件</h1>
-      <p>在此查看 K230 摄像头采集程序，并下载程序与仓库中提供的数据文件。</p>
+      <p>在线查看仓库中的 K230 摄像头采集程序，并下载 Python 程序与泡药机数据文件。</p>
       <div class="files">
         <article class="file">
-          <div><h2>K230 图像采集程序</h2><p>untitled_1.py · 按键触发采集并保存 JPEG 快照</p></div>
+          <div><h2>K230 图像采集程序</h2><p>untitled_1.py · 按键触发拍摄并保存 JPEG 快照</p></div>
           <a class="button" href="./untitled_1.py" download>下载 Python 代码</a>
         </article>
         <article class="file">
-          <div><h2>泡药机数据文件</h2><p>project.bin · 二进制文件，约 34.1 MiB</p></div>
+          <div><h2>泡药机数据文件</h2><p>project.bin · 二进制原始文件，约 34.1 MiB</p></div>
           <a class="button" href="./project.bin" download>下载数据文件</a>
         </article>
       </div>
@@ -34,7 +34,7 @@
         <summary>在线查看 K230 Python 采集代码</summary>
         <pre><code id="python-source">正在加载代码……</code></pre>
       </details>
-      <p class="note"><strong>数据格式说明：</strong><code>project.bin</code> 是仓库中的原始二进制文件，目前没有附带格式说明或点云解析器，因此网页暂不直接渲染为三维点云。可下载原文件；请勿将它误认为标准 PLY、PCD 或 XYZ 点云文件。K230 程序采集并保存的是 RGB565 摄像头图像的 JPEG 快照。</p>
+      <p class="note"><strong>数据格式说明：</strong><code>project.bin</code> 是仓库提供的原始二进制文件，未附格式说明或点云解析器，因此网页不能将其直接渲染为三维点云。可下载原文件；请勿将它误认为标准 PLY、PCD 或 XYZ 点云文件。K230 程序采集并保存的是 RGB565 摄像头图像的 JPEG 快照。</p>
       <a class="back" href="../../../..">← 返回项目主页</a>
     </section>
   </main>
