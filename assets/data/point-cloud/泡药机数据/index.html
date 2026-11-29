@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>泡药机数据文件 | 智测精构</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07111f;--panel:#10243b;--line:rgba(126,211,255,.2);--text:#edf7ff;--muted:#a3b6c6;--cyan:#55d9ff;--green:#55efbd}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:48px 20px;color:var(--text);font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 75% 0,rgba(79,124,255,.18),transparent 42%),var(--bg)}
+    main{width:min(820px,100%);margin:7vh auto}.eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}.panel{margin-top:24px;padding:clamp(24px,5vw,42px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(16,36,59,.94),rgba(7,17,31,.94));box-shadow:0 24px 70px rgba(0,0,0,.24)}
+    h1{margin:8px 0 12px;font-size:clamp(2rem,6vw,3.2rem)}p{color:var(--muted);line-height:1.8}.files{display:grid;gap:14px;margin:28px 0}.file{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px;border:1px solid var(--line);border-radius:14px;background:rgba(7,17,31,.55)}.file h2{margin:0 0 6px;font-size:1.05rem}.file p{margin:0;font-size:.9rem}.button{flex:none;padding:11px 16px;border-radius:10px;background:linear-gradient(120deg,var(--cyan),var(--green));color:#07111f;font-weight:700}.note{padding:16px;border-left:3px solid var(--cyan);background:rgba(85,217,255,.06);font-size:.92rem}.back{display:inline-block;margin-top:22px;color:var(--cyan)}@media(max-width:560px){body{padding:24px 14px}.file{align-items:flex-start;flex-direction:column}.button{width:100%;text-align:center}}
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">智测精构 · K230 Capture Workflow</p>
+    <section class="panel" aria-labelledby="page-title">
+      <h1 id="page-title">泡药机数据文件</h1>
+      <p>提供仓库中的 K230 摄像头采集程序与随附二进制数据文件，可在支持的设备或本地环境中下载查看。</p>
+      <div class="files">
+        <article class="file">
+          <div><h2>K230 图像采集程序</h2><p>untitled_1.py · 按键触发采集并保存 JPEG 快照</p></div>
+          <a class="button" href="./untitled_1.py" download>下载 Python 代码</a>
+        </article>
+        <article class="file">
+          <div><h2>泡药机数据文件</h2><p>project.bin · 二进制文件，约 34.1 MiB</p></div>
+          <a class="button" href="./project.bin" download>下载数据文件</a>
+        </article>
+      </div>
+      <p class="note"><strong>格式说明：</strong>仓库当前将数据文件保存为 <code>project.bin</code>，未附带格式说明或点云解析器，因此此页面提供原文件下载，不会将其误标为可直接预览的 PLY/PCD 点云。采集脚本保存的是 RGB 图像快照（JPEG），并非点云生成程序。</p>
+      <a class="back" href="../../../..">← 返回项目主页</a>
+    </section>
+  </main>
+</body>
+</html>
